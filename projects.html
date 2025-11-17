@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>West Summers | Projects</title>
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico"> 
+</head>
+<body>
+
+<link rel="stylesheet" href="styles.css">
+
+    <header>
+        <h1>My Development Projects</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Project Showcase</h2>
+
+        <section id="project-mom">
+            <h3>1. Pottery Website (for Mom)</h3>
+
+          
+            
+            
+            <map name="mommap">
+                <area 
+                    shape="rect" 
+                    coords="0, 0, 500, 500" 
+                    href="index.html" 
+                    alt="Image area links to Home Page">
+            </map>
+
+            <p>I built a small, single-page website for my mom's [Type of Business - e.g., craft store, service]. I focused on creating an accessible design and clear contact information for her local clients.</p>
+            <p>This project taught me the importance of understanding a client's specific needs and delivering simple, effective information architecture.</p>
+
+                    </section>
+
+        <hr>
+
+        <section id="project-portfolio">
+            <h3>2.Digital Portfolio</h3>
+
+                       
+            <p>This is the website you are currently viewing! It is a multi-page portfolio built to showcase my core competencies in HTML5 and advanced web APIs. Key features include a working resume, a project showcase, and a contact form.</p>
+            <p>The entire portfolio demonstrates proper code as a review of my skills.</p>
+
+                    </section>
+
+        <hr>
+        
+        <section id="graphics">
+            <h3>Web Graphics: Canvas and SVG</h3>
+
+            <h4>Canvas Graphic:</h4>
+            <canvas id="myCanvas" width="200" height="100" style="border:1px solid #c3c3c3;"></canvas>
+            
+            <h4>Inline SVG Logo:</h4>
+            <svg width="100" height="100">
+                <rect width="90" height="90" fill="#ADD8E6" stroke="#000080" stroke-width="2" />
+                <text x="50" y="55" font-family="Verdana" font-size="20" text-anchor="middle" fill="#000080">WS</text>
+            </svg>
+        </section>
+
+        <hr>
+
+        <section id="comparison">
+            <h3>Canvas vs. SVG Comparison</h3>
+                                  </section>
+
+    </main>
+
+    <footer>
+        <p>
+            Made with ❤️ in West Virginia 
+            &copy;2025
+        </p>
+    </footer>
+
+    <script>
+        // Set up the Canvas context
+        const canvas = document.getElementById("myCanvas");
+        const ctx = canvas.getContext("2d");
+
+        // 1. Draw a Circle
+        ctx.beginPath();
+        ctx.arc(50, 50, 40, 0, 2 * Math.PI);
+        ctx.fillStyle = "lightgreen";
+        ctx.fill();
+
+        // 2. Draw Text (Developer)
+        ctx.font = "18px sans-serif";
+        ctx.fillStyle = "black";
+        ctx.fillText("DEV", 100, 55); 
+    </script>
+</body>
+</html>
